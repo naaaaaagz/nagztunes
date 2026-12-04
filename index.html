@@ -783,6 +783,12 @@
         box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(120, 218, 232, 0.16);
       }
 
+      .platform-button.shortlink {
+        border-color: rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.04);
+        border-style: dashed;
+      }
+
       .platform-button.video-link {
         border-color: rgba(255, 255, 255, 0.2);
         background: linear-gradient(100deg, rgba(127, 85, 255, 0.38), rgba(255, 53, 207, 0.36), rgba(255, 143, 230, 0.28));
@@ -1822,7 +1828,7 @@
         { title: "Desert Snow", year: "2022", type: "single", genre: "UK Garage", cover: "dsnow.jpg", link: "https://fanlink.tv/desertsnow" },
         { title: "Sunday", year: "2022", type: "single", genre: "Chill-hop", cover: "sunday.jpg", link: "https://fanlink.tv/ngzsndy" },
         { title: "Soidawooy", year: "2021", type: "single", genre: "breakbeat", cover: "soida.jpg", link: "https://fanlink.tv/sdwy" },
-        { title: "GOOD", year: "2020", type: "lp", genre: "Electronic", cover: "good.jpg", link: "https://fanlink.tv/good2020" },
+        { title: "GOOD", year: "2020", type: "lp", genre: "Electronic", cover: "good.jpg", link: "https://fanlink.tv/good2020", slug: "good" },
         { title: "Charley Horse (feat. KcG)", year: "2019", type: "single", genre: "illbient", cover: "chorse.jpg", link: "https://fanlink.tv/chkcg" },
         { title: "Propaganda", year: "2019", type: "single", genre: "rough kuduro", cover: "prpgnd.jpg", link: "https://fanlink.tv/prpgnd" },
         { title: "Alright Today", year: "2015", type: "single", genre: "chillwave", cover: "atoday.jpg", link: "https://fanlink.tv/ngzat", video: "https://www.youtube.com/watch?v=6rwy7SM0xT8" },
@@ -3022,7 +3028,7 @@
       }
 
       function releaseCard(item, showYear = true, eager = false) {
-        const { title, year, genre, cover, link, video } = item;
+        const { title, year, genre, cover, link, video, slug } = item;
         const directLinks = serviceLinks[link] || {};
         const previewList = previewTracks[appleCollectionId(directLinks.apple)] || [];
         const tracks = Number(item.tracks) || previewList.length;
@@ -3040,6 +3046,8 @@
           return `<a class="platform-button ${service.className}" href="${href}" target="_blank" rel="noreferrer">${service.label}</a>`;
         }).filter(Boolean);
         if (video) buttons.push(`<a class="platform-button video-link" href="${video}" target="_blank" rel="noreferrer" data-video-modal data-video-title="${escapeHtml(title)}">VIDEO</a>`);
+        // always the last button; only for releases that have a shortlink page at nagz.space/<slug>
+        if (slug) buttons.push(`<a class="platform-button shortlink" href="https://nagz.space/${slug}" target="_blank" rel="noreferrer">Shortlink</a>`);
         const appleId = appleCollectionId(directLinks.apple);
         const albumPlayer = appleId ? albumPlayerShell(appleId, showYear ? " is-release-preview" : "") : "";
 
