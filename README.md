@@ -20,7 +20,7 @@ For a new release:
 
 1. Add an entry to `releases` (newest first): title, year, type, genre, cover, fanlink, optional YouTube video.
 2. Put the cover at `cover/<name>.jpg` (500×500) and a WebP copy at `cover/preview/<name>.webp`.
-3. Optional shortlink: add `slug: "name"` to the entry to get a last "Shortlink" button pointing to `https://nagz.space/<slug>`. The page itself lives in the nagzspace repo at `<slug>/index.html` (copy `good/` there, swap cover, title and links, and set `--bg` to the cover's average colour).
+3. Optional shortlink: add `slug: "name"` to the entry to get a last "Shortlink" button pointing to `https://music.nagz.space/<slug>`. The page itself lives in this repo at `<slug>/index.html` (copy `good/`, swap cover, title and links, and set `--bg` to the cover's average colour).
 4. Add its streaming links to `serviceLinks`, keyed by the fanlink URL.
 5. Add its Apple preview tracks to `previewTracks`, keyed by the Apple Music album ID (the number at the end of the Apple link). Track count and total length are calculated from these.
 

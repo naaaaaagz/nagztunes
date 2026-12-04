@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="nagz">
+<title>GOOD (LP) · nagz</title>
+<meta name="description" content="Listen to GOOD, the 2020 LP by nagz, on Spotify, Apple Music, YouTube Music, Tidal and Bandcamp.">
+<link rel="canonical" href="https://music.nagz.space/good/">
+<meta property="og:type" content="music.album">
+<meta property="og:title" content="GOOD (LP) · nagz">
+<meta property="og:description" content="Listen to GOOD, the 2020 LP by nagz.">
+<meta property="og:url" content="https://music.nagz.space/good/">
+<meta property="og:image" content="https://music.nagz.space/good/cover.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#dbe3e8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+
+  :root {
+    /* per-release values: --bg is the approximate average colour of cover.jpg,
+       --ink is a text colour with good contrast on it (dark for light covers, light for dark ones) */
+    --bg: #dbe3e8;
+    --ink: #17202a;
+    --ink-rgb: 23, 32, 42;
+    --font: "Segoe UI", Aptos, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(24px, 6vh, 56px) 20px calc(24px + env(safe-area-inset-bottom, 0px));
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+  }
+  main { width: min(420px, 100%); display: flex; flex-direction: column; align-items: center; }
+  .cover {
+    display: block;
+    width: min(420px, 100%);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 6px;
+    box-shadow: 0 18px 40px -18px rgba(var(--ink-rgb), .45), 0 2px 8px rgba(var(--ink-rgb), .12);
+  }
+  h1 { margin: 22px 0 2px; font-size: 1.25rem; font-weight: 600; letter-spacing: .16em; text-align: center; }
+  .sub { margin: 0 0 24px; font-size: .78rem; font-weight: 300; letter-spacing: .08em; opacity: .7; text-align: center; }
+  .links { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+  .links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 16px;
+    border: 1px solid rgba(var(--ink-rgb), .22);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .55);
+    color: var(--ink);
+    font-size: .9rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+  }
+  .links a:hover, .links a:focus-visible { background: rgba(255, 255, 255, .9); border-color: rgba(var(--ink-rgb), .5); transform: translateY(-1px); }
+  .links a:focus-visible, .back:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .back {
+    margin-top: auto;
+    padding-top: 40px;
+    color: var(--ink);
+    font-size: .78rem;
+    font-weight: 400;
+    letter-spacing: .1em;
+    text-decoration: none;
+    opacity: .75;
+  }
+  .back:hover, .back:focus-visible { opacity: 1; text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { .links a { transition: none; } .links a:hover, .links a:focus-visible { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="cover" src="cover.jpg" alt="GOOD cover art" width="500" height="500" fetchpriority="high">
+  <h1>GOOD</h1>
+  <p class="sub">nagz · LP · 2020</p>
+  <nav class="links" aria-label="Listen to GOOD">
+    <a href="https://open.spotify.com/album/6kIduLdQNkkMl0yF3hfg8X" target="_blank" rel="noreferrer">Spotify</a>
+    <a href="https://music.apple.com/us/album/good/1858431285?at=1001lbRT&amp;ct=555702" target="_blank" rel="noreferrer">Apple Music</a>
+    <a href="https://music.youtube.com/playlist?list=OLAK5uy_nVJFP-aggTiUhz9_3pBEOd8UR1YjKby0Y" target="_blank" rel="noreferrer">YouTube Music</a>
+    <a href="https://tidal.com/album/478763218" target="_blank" rel="noreferrer">Tidal</a>
+    <a href="https://nagz.bandcamp.com/album/good" target="_blank" rel="noreferrer">Bandcamp</a>
+  </nav>
+</main>
+<a class="back" href="https://music.nagz.space">Go back to all releases</a>
+</body>
+</html>

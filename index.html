@@ -3047,7 +3047,7 @@
         }).filter(Boolean);
         if (video) buttons.push(`<a class="platform-button video-link" href="${video}" target="_blank" rel="noreferrer" data-video-modal data-video-title="${escapeHtml(title)}">VIDEO</a>`);
         // always the last button; only for releases that have a shortlink page at nagz.space/<slug>
-        if (slug) buttons.push(`<a class="platform-button shortlink" href="https://nagz.space/${slug}" target="_blank" rel="noreferrer">Shortlink</a>`);
+        if (slug) buttons.push(`<a class="platform-button shortlink" href="https://music.nagz.space/${slug}" target="_blank" rel="noreferrer">Shortlink</a>`);
         const appleId = appleCollectionId(directLinks.apple);
         const albumPlayer = appleId ? albumPlayerShell(appleId, showYear ? " is-release-preview" : "") : "";
 
